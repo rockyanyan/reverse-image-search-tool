@@ -1,3 +1,17 @@
+<div align="center">
+
+<img src="docs/banner.png" alt="以图识图工具 · 反向图片搜索" width="100%" />
+
+<img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="badge" />
+<img src="https://img.shields.io/badge/5%20files-0ea5e9?style=for-the-badge&logo=files&logoColor=white" alt="badge" />
+<img src="https://img.shields.io/badge/desktop--app-6366f1?style=for-the-badge" alt="badge" />
+<img src="https://img.shields.io/badge/gui-6366f1?style=for-the-badge" alt="badge" />
+<img src="https://img.shields.io/badge/image--search-6366f1?style=for-the-badge" alt="badge" />
+
+</div>
+
+---
+
 # 以图识图工具 · 反向图片搜索
 
 上传一张图片，程序并行向多家搜索引擎提交以图搜图请求，把图片来源链接列出，并可一键在浏览器中打开。
